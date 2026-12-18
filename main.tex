@@ -1,0 +1,140 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% Style & color
+\moderncvstyle{classic} % alternative: casual, classic, oldstyle
+\moderncvcolor{blue}    % alternative: orange, green, red, purple
+\usepackage[
+    style=authortitle,
+    sorting=ydnt,
+    maxbibnames=99,
+    giveninits=false
+]{biblatex}
+
+\addbibresource{citations.bib}
+
+% Bold Alessandro Russo and Alessandro Sebastian Russo
+\newcommand*{\ifmyname}[2]{%
+    \ifboolexpr{
+        test {\ifdefstring{\namepartfamily}{Russo}}
+        and
+        (
+            test {\ifdefstring{\namepartgiven}{Alessandro}}
+            or
+            test {\ifdefstring{\namepartgiven}
+                {Alessandro\bibnamedelima Sebastian}}
+        )
+    }
+    {#1}
+    {#2}%
+}
+
+\renewcommand*{\mkbibnamegiven}[1]{%
+    \ifmyname{\mkbibbold{#1}}{#1}%
+}
+
+\renewcommand*{\mkbibnamefamily}[1]{%
+    \ifmyname{\mkbibbold{#1}}{#1}%
+}
+
+% Font & encoding
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.9]{geometry}
+
+
+% Personal data
+\firstname{Alessandro Sebastian}
+\familyname{Russo}
+\title{Machine Learning Engineer | PhD in Artificial \\ Intelligence | Computer Vision \& Neuro-Symbolic AI} 
+\address{Rome, Italy}{}{}
+\mobile{+39 393 440 6785}
+\email{russo.alessandro199@gmail.com}
+\social[linkedin]{alessandro-russo-4880b8173}
+% Uncomment if you have GitHub/Scholar
+% \social[Scholar]{https://scholar.google.com/citations?hl=en\&user=X0SF5xEAAAAJ}
+\social[github]{https://github.com/Alerusso199}
+\social[orcid]{0009-0009-6711-8277}
+
+%----------------------------------------------------------------------------------
+\begin{document}
+\makecvtitle
+
+%----------------------------------------------------------------------------------
+\section{Professional Profile}
+Machine Learning Engineer with experience in designing and deploying deep learning models for computer vision, medical imaging, and visual reasoning. Strong background in Transformers, Scene Graph Generation, and Neuro-Symbolic AI. Proven ability to deliver end-to-end ML solutions, from data processing to model development and evaluation, in collaborative engineering environments. Published in top venues, with hands-on experience in cross-institutional R\&D projects.
+
+%----------------------------------------------------------------------------------
+\section{Professional Experience}
+\cventry{Mar 2026 -- Present}{AI \& Computer Vision Researcher}{Deepplants SRL}{Rome, Italy}{}{
+Research on computer vision methods for plant species recognition and plant health monitoring.
+\begin{itemize}%
+    \item Developed deep learning models for plant species identification and stress recognition using transformer vision architectures.
+    \item Designed multi-modal approaches combining plant images with environmental and weather data.
+    \item Built training and evaluation pipelines for imbalanced datasets, transfer learning, and cross-dataset benchmarking.
+    \item Published at ECCV 2026.
+\end{itemize}}
+
+\cventry{Nov 2022 -- Sep 2026}{PhD Candidate}{Politecnico di Torino}{Turin, Italy}{}{
+Research on Neuro-Symbolic AI and Scene Graph Generation for visual scene understanding.
+\begin{itemize}%
+    \item Designed and implemented ML architectures combining symbolic reasoning with deep learning for visual scene understanding.
+    \item Built and evaluated Transformer-based models for autonomous driving and scene graph generation.
+    \item Developed end-to-end pipelines for data preparation, training, validation, and benchmarking.
+    \item Collaborated with cross-functional and external research teams to deliver applied ML solutions.
+    \item Mentored students and supported project coordination in large research efforts.
+    \item Published at WACV 2023, IJCNN 2024, NeSy 2024, MedIA 2025, IT Professional 2026, ECCV 2026.
+\end{itemize}}
+
+\cventry{Feb 2022 -- Oct 2022}{Research Scholarship}{Politecnico di Torino}{Turin, Italy}{}{
+Researched ML models for visual recognition and reasoning tasks in the medical setting.
+\begin{itemize}%
+    \item Developed end-to-end pipeline, from data preparation to training, validation, and benchmarking.
+    \item Collaborated in multi-institutional research projects.
+\end{itemize}}
+
+%----------------------------------------------------------------------------------
+\section{Selected Projects}
+\cventry{Feb 2022 -- Mar 2023}{Machine Learning Developer (AIBIBank, Medical Imaging)}{Politecnico di Torino}{Turin, Italy}{}{
+\begin{itemize}%
+    \item Built a Transformer-based ML architecture for mammography analysis.
+    \item Developed a triage system to detect micro-calcifications in high-resolution mammographies.
+    \item Results published in \textit{Medical Image Analysis}, Vol. 99 (2025).
+    \item The proposed pipeline was granted a national patent in 2026.
+\end{itemize}}
+
+\cventry{Apr 2021 -- Dec 2021}{Master Thesis Project (Insurance Domain)}{Politecnico di Torino}{Turin, Italy}{}{
+\begin{itemize}%
+    \item Designed a multi-task deep learning model for image re-identification \& damage detection using Visual Transformers.
+    \item Results published at \textit{WACV 2023}.
+\end{itemize}}
+
+%----------------------------------------------------------------------------------
+\section{Technical \& Soft Skills}
+\cvitem{ML/AI}{Deep Learning, Vision Transformers, CNNs, Multi-task Learning, Scene Graph Generation, Neuro-Symbolic AI, Prompt Engineering, Explainability}
+\cvitem{Languages}{Python, C, C++, Java, SQL}
+\cvitem{AI/ML Frameworks \& Libraries}{PyTorch, TensorFlow, Keras, Numpy, Pandas, OpenCV, HuggingFace, timm}
+\cvitem{Other}{Git, Linux, Docker, MATLAB, LaTeX, ReactNative, Kotlin}
+\cvitem{Expertise}{Deep Learning, Computer Vision, Transformers, Scene Graphs, Neuro-Symbolic AI, Explainable AI, Prompt Engineering}
+\cvitem{Soft Skills}{Strong communication, Technical writing, Team collaboration, Analytical thinking, Structured problem-solving, Research rigor, Autonomy and ownership of end-to-end workflows, Adaptability, Time management, Mentoring and tutoring experience, Solutions-oriented mindset}
+\vspace{1cm}
+%----------------------------------------------------------------------------------
+\section{Publications}
+\begin{refsection}[citations.bib]
+\nocite{*}
+\cvitem{}{
+\printbibliography[heading=none]}
+\end{refsection}
+
+%----------------------------------------------------------------------------------
+\section{Education}
+\cventry{2022 -- 2026}{PhD in Computer Engineering}{Politecnico di Torino}{}{}{}
+\cventry{2021}{M.Sc. in Data Science}{Politecnico di Torino}{}{}{}
+\cventry{2019}{B.Sc. in Computer Engineering}{Politecnico di Torino}{}{}{}
+
+%----------------------------------------------------------------------------------
+\section{Languages}
+\cvitem{Italian}{Native}
+\cvitem{English}{Proficient (C1 Level)}
+\cvitem{Spanish}{Basic}
+
+\end{document}
+
